@@ -1,0 +1,77 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../CSS/CssContacto.css">
+        <title>Contacto</title>
+        <meta charset="UTF-8">
+        <meta name="keywords" content="anime, manga, series, películas animadas, libros, japón">
+        <meta name="Descripción" content="Esta página es para contactar a los que llevan la webs en caso de problemas">
+    </head>
+
+    <body>
+        <div id="arriba">
+            <img src="../Imágenes/Logo.png" id="logo">  
+            <ul id="lista">
+                <li class="opciones"><a href="index.html">Inicio</a></li>
+
+                <li class="opciones"><a href="Historia.html">Historia</a></li>
+
+                <li class="opciones"><a href="Descubrir.html">Descubrir</a>
+                    <ul id="submenu">
+						<li><a href="Anime.html">Anime</a></li>
+						<li><a href="Manga.html">Manga</a></li>
+					</ul>
+                </li>
+
+                <li class="opciones"><a href="Contacto.html">Contacto</a></li>
+
+                <li class="opciones"><a href="Precios.html">Precios</a></li>
+            </ul>
+        </div>
+
+        <div id="medio">
+            <div id="Bloque">
+                <form action="" method="post" enctype="multipart/form-data">
+                    <fieldset>
+                        <legend>CONTACTO</legend>
+
+                        Nombre
+                        <input type="text" name="nombre" placeholder="Introduce tu nombre" size="25">
+                        
+                        <br>
+
+                        Apellidos
+                        <input type="text" name="apellidos" placeholder="Introduce tus apellidos" size="25">
+
+                        <br>
+
+                        ¿Tiene cuenta? <br>
+                        <select name="cuenta">
+                            <option>Seleccionar</option>
+                            <option>Tengo cuenta</option>
+                            <option>No tengo cuenta</option>
+                        </select>
+
+                        <br>
+
+                        ¿En qué apartados tiene problemas? <br>
+                        <input type="radio" name="apartado" value="Crear cuenta"> Crear Cuenta
+                        <input type="radio" name="apartado" value="Iniciar sesión">Iniciar sesión
+                        <input type="radio" name="apartado" value="Suscripción">Suscripción
+                        <input type="radio" name="apartado" value="Pago">Pago
+                        <br>
+
+                        Redacte su problema <br>
+                        <textarea name="problema" cols="20" rows="10"></textarea>
+                    </fieldset>
+                    <input class="botones" type="submit" value="Enviar">
+                    <input class="botones" id="borrar" type="reset" value="Borrar">
+                </form>
+            </div>
+        </div>
+
+        <footer id="abajo">
+        <div ><h6>©️2026 ANMG | Contacto</h6></div>
+        </footer>
+    </body>
+</html>

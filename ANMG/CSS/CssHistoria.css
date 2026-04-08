@@ -1,0 +1,325 @@
+*
+{
+ margin: 0px;
+  padding: 0px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  font-family: 'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+
+title
+{
+  display: none;
+}
+
+
+a
+{
+  text-decoration:none;
+}
+
+#arriba
+{
+  background-color: black;
+  height: 95px;
+  position: sticky; top: 0;
+  z-index: 1000;
+}
+
+#lista
+{
+    font-size: x-large;
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+    margin: 20px;
+    margin-left: 78%;
+    padding: 10px;
+    margin-top: -80px;
+    z-index: 100;
+}
+
+.opciones
+{
+  font-size: large;
+  padding: 10px;
+}
+
+#logo
+{
+  padding: 20px;
+  height: 55px;
+  width: 55px;
+}
+
+#submenu{
+	position: absolute;
+  top: 57%;
+	background: rgb(30, 30, 30);
+	width: 150px;
+	visibility: hidden;
+	opacity: 0;
+	transition: 1.5s;
+}
+
+#submenu li a{
+	display: block;
+	padding: 15px;
+	color: white;
+}
+
+#lista li:hover #submenu{
+	visibility: visible;
+	opacity: 1;
+}
+
+#medio
+{
+  width: 1897px;
+  height: 2100px;
+}
+  
+#medio2
+{
+  display: none;
+}
+
+#flip
+{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: 3s;
+  transform-style: preserve-3d; 
+}
+
+#medio:hover #flip
+{
+  transform: rotateY(180deg);
+}
+
+#frente, #atras
+{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+#frente {
+  background-image: url(../Imágenes/FondoH.png);
+  z-index: 2;
+}
+
+#atras {
+  background-image: url(../Imágenes/FondoUkiyo-e.png);
+  transform: rotateY(180deg);
+}
+
+#texto
+{
+  position: absolute;
+  top: 3%;
+  margin-left: 60%;
+  width: 40%;
+}
+
+#flip2
+{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transition: 3s;
+  transform-style: preserve-3d; 
+}
+
+#medio:hover #flip2
+{
+  transform: rotateY(180deg);
+}
+
+#frente2, #atras2
+{
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  backface-visibility: hidden; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+#frente2
+{
+  background-image: url(../Imágenes/FondoH2.png);
+  z-index: 2; 
+}
+
+#atras2
+{
+  background-image: url(../Imágenes/FondoAnime.png);
+  transform: rotateY(180deg);
+}
+
+#texto2
+{
+  position: absolute;
+  top: 3%;
+  margin-right: 60%;
+  width: 40%;
+}
+
+p
+{
+  width: 100%;
+  color: black;
+  text-align: center;
+  justify-content:center;
+  font-size: x-large;
+}
+
+u
+{
+  color: black;
+  text-align: center;
+  justify-content: center;
+}
+
+h3
+{
+  color: black;
+  text-align: center;
+  justify-content: center;
+}
+
+#abajo
+{
+    background-color: black;
+    height: 20px;
+    align-items: center;
+    padding: 20px;
+    font-size: larger;
+}
+
+@media screen and (max-width:1300px)
+{
+  #lista
+  {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+    margin: 20px;
+    margin-left: 70%;
+    padding: 10px;
+    margin-top: -80px;
+    z-index: 100;
+  }
+
+  .opciones
+  {
+    font-size: medium;
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width:600px)
+{
+  #arriba
+  {
+      position: inherit;
+  }
+
+  #lista
+  {   
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items: center;
+    margin: 20px;
+    margin-left: 42%;
+    padding: 10px;
+    margin-top: -80px;
+    z-index: 100;
+  }
+
+  .opciones
+  {
+    font-size: x-small;
+    padding: 10px;
+  }
+
+  #submenu
+  {
+    position: absolute;
+    top: 5%;
+    background: rgb(30, 30, 30);
+    width: 75px;
+    visibility: hidden;
+    opacity: 0;
+    transition: 1.5s;
+  }
+
+  #medio
+  {
+    display: flex;
+    color: black;
+    justify-content: center;
+    height: 793px;
+    display: none;
+  }
+
+  #medio2
+  {
+    display: flex;
+    color: black;
+    height: 800px;
+  }
+
+  .bloques
+  {
+    display: flex;
+    font-size: small;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: 225px;
+    padding: 10px;
+    margin-left: 5%;
+    margin-top: 75px;
+    margin-bottom: 50px;
+    border: 2px solid rgb(111, 35, 182);
+  }
+
+  #texto
+  {
+    width: 85%;
+    font-size: xx-small;
+    margin-top: 165px;
+    margin-left: -5px;
+  }
+
+  u
+  {
+    font-size: medium;
+  }
+
+  #texto2
+  {
+    width: 85%;
+    font-size: xx-small;
+    margin-left: -5px;
+    margin-top: 53  5px;
+  }
+}

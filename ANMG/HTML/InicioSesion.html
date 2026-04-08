@@ -1,0 +1,82 @@
+<!doctype html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../CSS/CssInicioSesion.css">
+        <title>Inicio Sesion</title>
+        <meta charset="UTF-8">
+        <meta name="keywords" content="anime, manga, series, películas animadas, libros, japón">
+        <meta name="Descripción" content="Esta página es para inicir sesión">
+    </head>
+
+    <body>
+        <div id="arriba">
+            <img src="../Imágenes/Logo.png" id="logo">  
+            <ul id="lista">
+                <li class="opciones"><a href="index.html">Inicio</a></li>
+
+                <li class="opciones"><a href="Historia.html">Historia</a></li>
+
+                <li class="opciones"><a href="Descubrir.html">Descubrir</a>
+                    <ul id="submenu">
+						<li><a href="Anime.html">Anime</a></li>
+						<li><a href="Manga.html">Manga</a></li>
+					</ul>
+                </li>
+
+                <li class="opciones"><a href="Contacto.html">Contacto</a></li>
+
+                <li class="opciones"><a href="Precios.html">Precios</a></li>
+            </ul>
+        </div>
+
+        <div id="medio">
+            <div id="Bloque">
+                <div id="titulo">
+                    Acceder
+                </div>
+                    <form id="formulario" autocomplete="on" method="POST">
+                        <div>
+                            <span>
+                                <div>
+                                    <label>
+                                        <div>
+                                            Dirección de email
+                                        </div>
+                                        <input autocomplete="email" type="email" value="" name="email">
+                                    </label>
+                                </div>
+                            </span>
+                            <span>
+                                <div data-t="password-input">
+                                    <label>
+                                        <div>
+                                            Contraseña
+                                        </div>
+                                        <input autocomplete="current-password" aria-label="Contraseña" type="password" value="" name="password">
+                                    </label>
+                                </div>
+                            </span>
+                        </div>
+                        <div>
+                            <a href="Error.html"><button data-t="login-button" type="submit" style="pointer-events: none;">
+                                Acceder
+                            </button></a>
+                        </div>
+                        <p> 
+                            <a id="CuentaN" data-t="create-one-link" href="CrearCuenta.html">Crear cuenta</a>
+                        </p>
+                    </form>
+            </div>
+        </div>
+
+        <footer id="abajo">
+        <div ><h6>©️2026 ANMG | Contacto</h6></div>
+        </footer>
+    </body>
+</html>
+
+
+
+
+
+
